@@ -38,3 +38,6 @@ This repository is being used to practice Git remotes.
 ## Chapter 6 Practice: Branch-based Workflow
 
 Customer email cleaning should trim whitespace and convert emails to lowercase before downstream matching.
+
+## Chapter 7 Recovery Note
+Practising safe Git recovery.
