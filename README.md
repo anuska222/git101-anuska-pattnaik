@@ -41,3 +41,6 @@ Customer email cleaning should trim whitespace and convert emails to lowercase b
 
 ## Chapter 7 Recovery Note
 Practising safe Git recovery.
+
+## Chapter 9 Practice
+Observing GitHub Actions workflow execution.
