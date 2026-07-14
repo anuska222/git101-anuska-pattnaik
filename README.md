@@ -38,3 +38,7 @@ This repository is being used to practice Git remotes.
 ## Chapter 6 Practice: Branch-based Workflow
 
 Customer email cleaning should trim whitespace and convert emails to lowercase before downstream matching.
+
+## Git101 Capstone Note
+
+Customer email values should be trimmed and converted to lowercase before downstream matching to ensure consistent data quality.
